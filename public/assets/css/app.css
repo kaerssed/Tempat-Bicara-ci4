@@ -1,0 +1,155 @@
+@keyframes floatButton {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+.animate-float {
+    animation: floatButton 2.5s ease-in-out infinite;
+}
+
+/* 1. Tema Default (Terracotta & Sage + Warm Ivory) */
+:root, body[data-theme="default"] {
+    --bg-page: #FAF7F2;
+    --surface-soft: #FAF7F2;
+    --surface-border: #EBE0D0;
+    --primary: #D95D39;
+    --primary-hover: #C04B29;
+    --primary-soft: #FFF4EF;
+    --primary-border: #FDE3D7;
+    --secondary: #2E6F65;
+    --secondary-hover: #23574F;
+    --secondary-soft: #F2F7F6;
+    --secondary-border: #DCEBE8;
+    --hero-grad: linear-gradient(135deg, #FFF7F2 0%, #FBF0E8 55%, #F2F7F6 100%);
+    --hero-border: #F2DDD0;
+    --brand-grad: linear-gradient(135deg, #D95D39 0%, #2E6F65 100%);
+}
+
+/* 2. Tema Ocean Calm (Laut Tenang) */
+body[data-theme="ocean"] {
+    --bg-page: #F0F7FF;
+    --surface-soft: #F0F9FF;
+    --surface-border: #BAE6FD;
+    --primary: #0284C7;
+    --primary-hover: #0369A1;
+    --primary-soft: #E0F2FE;
+    --primary-border: #BAE6FD;
+    --secondary: #0D9488;
+    --secondary-hover: #0F766E;
+    --secondary-soft: #CCFBF1;
+    --secondary-border: #99F6E4;
+    --hero-grad: linear-gradient(135deg, #E0F2FE 0%, #F0F9FF 55%, #CCFBF1 100%);
+    --hero-border: #BAE6FD;
+    --brand-grad: linear-gradient(135deg, #0284C7 0%, #0D9488 100%);
+}
+
+/* 3. Tema Forest Zen (Hutan Damai) */
+body[data-theme="forest"] {
+    --bg-page: #F2F9F4;
+    --surface-soft: #F0FDF4;
+    --surface-border: #BBF7D0;
+    --primary: #16A34A;
+    --primary-hover: #15803D;
+    --primary-soft: #DCFCE7;
+    --primary-border: #BBF7D0;
+    --secondary: #15803D;
+    --secondary-hover: #166534;
+    --secondary-soft: #ECFDF5;
+    --secondary-border: #A7F3D0;
+    --hero-grad: linear-gradient(135deg, #DCFCE7 0%, #F0FDF4 55%, #ECFCCB 100%);
+    --hero-border: #BBF7D0;
+    --brand-grad: linear-gradient(135deg, #16A34A 0%, #0D9488 100%);
+}
+
+/* 4. Tema Sunset Warmth (Senja Hangat) */
+body[data-theme="sunset"] {
+    --bg-page: #FFF8F1;
+    --surface-soft: #FFFBEB;
+    --surface-border: #FDE68A;
+    --primary: #EA580C;
+    --primary-hover: #C2410C;
+    --primary-soft: #FFEDD5;
+    --primary-border: #FED7AA;
+    --secondary: #B45309;
+    --secondary-hover: #92400E;
+    --secondary-soft: #FEF3C7;
+    --secondary-border: #FDE68A;
+    --hero-grad: linear-gradient(135deg, #FFEDD5 0%, #FEF3C7 55%, #FCE7F3 100%);
+    --hero-border: #FED7AA;
+    --brand-grad: linear-gradient(135deg, #EA580C 0%, #D97706 100%);
+}
+
+body {
+    background-color: var(--bg-page);
+    color: #1E293B;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.25s ease;
+}
+.brand-logo-box {
+    background: var(--brand-grad);
+}
+.hero-card {
+    background: var(--hero-grad);
+    border: 1px solid var(--hero-border);
+    transition: background 0.25s ease, border-color 0.25s ease;
+}
+.modal-hero-banner {
+    background: var(--hero-grad);
+}
+.mission-header-bg {
+    background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 52%, #EA580C 100%);
+}
+.surface-card {
+    background: #FFFFFF;
+    border: 1px solid #ECE6DD;
+    box-shadow: 0 6px 24px -6px rgba(30, 41, 59, 0.05);
+}
+
+button, a, input:not([type="range"]), textarea, select {
+    min-height: 44px;
+}
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 2px;
+}
+
+@keyframes modalPop {
+    from { opacity: 0; transform: scale(0.95) translateY(8px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}
+.animate-modal {
+    animation: modalPop 0.25s ease-out forwards;
+}
+
+/* Custom Slider Durasi & Volume */
+input[type="range"].player-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 6px;
+    border-radius: 9999px;
+    background: #E5E7EB;
+    cursor: pointer;
+    min-height: 0;
+}
+input[type="range"].player-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    border: 1.5px solid #E2E8F0;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.22);
+    transition: transform 0.12s ease;
+}
+input[type="range"].player-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.12);
+}
+input[type="range"].player-slider::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    border: 1.5px solid #E2E8F0;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.22);
+    cursor: pointer;
+}

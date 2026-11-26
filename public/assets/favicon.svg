@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="tbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D95D39" />
+      <stop offset="55%" stop-color="#7B644A" />
+      <stop offset="100%" stop-color="#3E5C4E" />
+    </linearGradient>
+  </defs>
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#tbGrad)" />
+  
+  <path d="M32 18c-8.28 0-15 6.04-15 13.5 0 3.32 1.34 6.36 3.56 8.72L18.5 46l6.45-2.15c2.17.74 4.55 1.15 7.05 1.15 8.28 0 15-6.04 15-13.5S40.28 18 32 18z" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <line x1="26" y1="29.5" x2="38" y2="29.5" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+  <line x1="26" y1="35.5" x2="34" y2="35.5" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+</svg>
